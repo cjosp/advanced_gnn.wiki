@@ -1,1 +1,1 @@
-Welcome to the advanced_gnn wiki!
+Welcome to the advanced_gnn wiki! Please see the pages for each lab.
